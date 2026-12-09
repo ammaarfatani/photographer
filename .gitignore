@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.next-*
+out/
+build/
+dist/
+coverage/
+*.log
+.env*
+!.env.example
